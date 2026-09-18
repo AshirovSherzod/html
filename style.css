@@ -1,0 +1,12 @@
+.wrapper {
+  width: 250px;
+  height: 200px;
+  background-color: red;
+}
+
+@media (max-width: 1240px) {
+  .wrapper {
+    width: 100%;
+    background-color: blue;
+  }
+}
